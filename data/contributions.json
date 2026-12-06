@@ -1,12 +1,12 @@
 {
   "username": "shabadgrover",
-  "generated_at": "2026-12-05T05:18:04Z",
+  "generated_at": "2026-12-06T04:55:22Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 163,
-  "active_days": 60,
+  "total_contributions": 161,
+  "active_days": 59,
   "avg_per_active_day": 2.7,
   "current_streak": {
     "length": 0,
@@ -23,10 +23,6 @@
     "count": 17
   },
   "monthly": [
-    {
-      "month": "2025-11",
-      "total": 2
-    },
     {
       "month": "2025-12",
       "total": 8
@@ -81,34 +77,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 2
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0
-    },
     {
       "date": "2025-12-07",
       "count": 1
@@ -1563,6 +1531,10 @@
     },
     {
       "date": "2026-12-05",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
       "count": 0
     }
   ]
